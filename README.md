@@ -21,7 +21,7 @@ An independent artificial intelligence project under active development, focused
 
 ### Professional Presentation
 
-[View Personal AI Portfolio (PDF)](./Personal_AI_Portfolio.pdf)
+[View my Personal AI System presentation](https://github.com/l2aleksus/professional-portfolio)
 
 
 ### Development Status
